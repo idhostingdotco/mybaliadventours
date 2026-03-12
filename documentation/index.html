@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bali Adventours - Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .main {
+            padding: 3rem 0;
+        }
+        
+        .welcome-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .welcome-card h2 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .quick-link {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border-left: 4px solid #667eea;
+        }
+        
+        .quick-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+        
+        .quick-link h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        .quick-link p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .doc-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .doc-section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #eee;
+        }
+        
+        .doc-list {
+            list-style: none;
+        }
+        
+        .doc-list li {
+            margin-bottom: 1rem;
+        }
+        
+        .doc-list a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .doc-list a:hover {
+            text-decoration: underline;
+        }
+        
+        .doc-list a::before {
+            content: "📄";
+            font-size: 1.2rem;
+        }
+        
+        .doc-description {
+            color: #666;
+            font-size: 0.9rem;
+            margin-left: 2rem;
+            margin-top: 0.25rem;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: #667eea;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-left: 0.5rem;
+        }
+        
+        .badge.new {
+            background: #48bb78;
+        }
+        
+        .badge.important {
+            background: #f56565;
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .quick-links {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>🏝️ Bali Adventours Documentation</h1>
+            <p>Complete guide to setting up and managing your tour booking platform</p>
+        </div>
+    </div>
+    
+    <div class="main">
+        <div class="container">
+            <div class="welcome-card">
+                <h2>👋 Welcome!</h2>
+                <p>Thank you for purchasing Bali Adventours! This documentation will help you get started in just <strong>30-45 minutes</strong>.</p>
+                <p style="margin-top: 1rem;">Choose where to start based on your needs:</p>
+            </div>
+            
+            <div class="quick-links">
+                <a href="getting-started.html" class="quick-link">
+                    <div class="icon">🚀</div>
+                    <h3>Quick Start</h3>
+                    <p>Get up and running in 30-45 minutes</p>
+                </a>
+                
+                <a href="installation.html" class="quick-link">
+                    <div class="icon">⚙️</div>
+                    <h3>Installation Guide</h3>
+                    <p>Step-by-step setup instructions</p>
+                </a>
+                
+                <a href="features.html" class="quick-link">
+                    <div class="icon">✨</div>
+                    <h3>Features Overview</h3>
+                    <p>What you just purchased</p>
+                </a>
+                
+                <a href="deployment.html" class="quick-link">
+                    <div class="icon">🌐</div>
+                    <h3>Deployment</h3>
+                    <p>Deploy to production</p>
+                </a>
+            </div>
+            
+            <div class="doc-section">
+                <h2>📚 Essential Documentation</h2>
+                <ul class="doc-list">
+                    <li>
+                        <a href="getting-started.html">Getting Started Guide <span class="badge important">START HERE</span></a>
+                        <div class="doc-description">Quick orientation and setup overview</div>
+                    </li>
+                    <li>
+                        <a href="installation.html">Installation Guide</a>
+                        <div class="doc-description">Complete step-by-step installation (30-45 minutes)</div>
+                    </li>
+                    <li>
+                        <a href="features.html">Project Summary & Features</a>
+                        <div class="doc-description">Complete list of all features and capabilities</div>
+                    </li>
+                    <li>
+                        <a href="../LICENSE.md">License Information</a>
+                        <div class="doc-description">Usage rights and restrictions</div>
+                    </li>
+                    <li>
+                        <a href="../CHANGELOG.md">Changelog</a>
+                        <div class="doc-description">Version history and updates</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="doc-section">
+                <h2>🔧 Setup Guides</h2>
+                <ul class="doc-list">
+                    <li>
+                        <a href="create-admin.html">Create Admin User</a>
+                        <div class="doc-description">Set up your first admin account</div>
+                    </li>
+                    <li>
+                        <a href="brevo-setup.html">Brevo Email Setup</a>
+                        <div class="doc-description">Configure email automation and notifications</div>
+                    </li>
+                    <li>
+                        <a href="paypal-setup.html">PayPal Integration</a>
+                        <div class="doc-description">Set up payment processing</div>
+                    </li>
+                    <li>
+                        <a href="vercel-cron.html">Vercel Cron Jobs</a>
+                        <div class="doc-description">Automated email reminders and review requests</div>
+                    </li>
+                    <li>
+                        <a href="deployment.html">Deployment Guide</a>
+                        <div class="doc-description">Deploy to Vercel, Netlify, or your own server</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="doc-section">
+                <h2>📖 Usage Guides</h2>
+                <ul class="doc-list">
+                    <li>
+                        <a href="tour-management.html">Tour Management</a>
+                        <div class="doc-description">How to create, edit, and manage tours</div>
+                    </li>
+                    <li>
+                        <a href="features.html">Complete Feature List</a>
+                        <div class="doc-description">All features explained in detail</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="doc-section">
+                <h2>🔍 Reference & Analysis</h2>
+                <ul class="doc-list">
+                    <li>
+                        <a href="comprehensive-analysis.html">Comprehensive Analysis Report</a>
+                        <div class="doc-description">Deep dive into platform architecture and features</div>
+                    </li>
+                    <li>
+                        <a href="preparation-plan.html">CodeCanyon Preparation Plan</a>
+                        <div class="doc-description">How this package was prepared for CodeCanyon</div>
+                    </li>
+                    <li>
+                        <a href="analysis-summary.html">Analysis Summary</a>
+                        <div class="doc-description">Quick overview of platform capabilities</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="doc-section">
+                <h2>🆘 Support</h2>
+                <p><strong>Included:</strong> 6 months of support from purchase date</p>
+                <p><strong>How to Get Help:</strong></p>
+                <ol style="margin-left: 2rem; margin-top: 1rem;">
+                    <li>Check this documentation (most answers are here)</li>
+                    <li>Review troubleshooting sections in guides</li>
+                    <li>Contact via CodeCanyon item support page</li>
+                    <li>Response time: Usually 24-48 hours</li>
+                </ol>
+            </div>
+            
+            <div class="welcome-card" style="background: #f7fafc; border-left: 4px solid #667eea;">
+                <h2>🎯 Your Next Steps</h2>
+                <ol style="margin-left: 2rem; margin-top: 1rem; line-height: 2;">
+                    <li>Read the <a href="getting-started.html" style="color: #667eea;">Getting Started Guide</a></li>
+                    <li>Follow the <a href="installation.html" style="color: #667eea;">Installation Guide</a> (30-45 minutes)</li>
+                    <li>Create your first tour</li>
+                    <li>Set up payments and email</li>
+                    <li>Deploy to production!</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bali Adventours - Tour Booking Platform</p>
+            <p style="margin-top: 0.5rem; opacity: 0.8;">Version 1.0.0 | Built with ❤️ for the travel industry</p>
+        </div>
+    </div>
+</body>
+</html>

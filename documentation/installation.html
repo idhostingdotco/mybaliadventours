@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Installation Guide - Bali Adventours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>⚙️ Installation Guide</h1>
+            <p><a href="index.html" style="color: white; opacity: 0.9;">← Back to Documentation</a></p>
+        </div>
+    </div>
+    
+    <div class="main">
+        <div class="container">
+            <div class="content">
+                <div class="alert alert-info">
+                    <strong>📖 Complete Installation Instructions</strong><br>
+                    For the complete step-by-step installation guide, please refer to <strong>INSTALLATION.md</strong> in the root directory.
+                    This file contains detailed instructions for every step of the setup process.
+                </div>
+                
+                <h2>⏱️ Time Required: 30-45 Minutes</h2>
+                
+                <h2>📋 Quick Overview</h2>
+                
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Extract & Install Dependencies</h3>
+                            <pre><code>unzip bali-adventours.zip
+cd bali-adventours
+npm install</code></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Create Supabase Project</h3>
+                            <ul>
+                                <li>Go to <a href="https://supabase.com" target="_blank">supabase.com</a></li>
+                                <li>Create a new project</li>
+                                <li>Run the SQL from <code>/database/schema.sql</code></li>
+                                <li>Copy your API keys</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Configure Environment Variables</h3>
+                            <pre><code>cp .env.example .env.local</code></pre>
+                            <p>Then edit <code>.env.local</code> with your API keys from:</p>
+                            <ul>
+                                <li>Supabase (URL and Anon Key)</li>
+                                <li>ImgBB (API Key)</li>
+                                <li>PayPal (Client ID - optional)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Setup Email Automation</h3>
+                            <p>Follow <a href="brevo-setup.html">Brevo Setup Guide</a> to configure email notifications</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>Run Development Server</h3>
+                            <pre><code>npm run dev</code></pre>
+                            <p>Open <code>http://localhost:5173</code> in your browser</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">6</div>
+                        <div class="step-content">
+                            <h3>Create Admin Account</h3>
+                            <p>Follow <a href="create-admin.html">Create Admin User Guide</a></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2>📂 Required Files</h2>
+                
+                <table>
+                    <tr>
+                        <th>File</th>
+                        <th>Purpose</th>
+                    </tr>
+                    <tr>
+                        <td><code>.env.example</code></td>
+                        <td>Environment variable template</td>
+                    </tr>
+                    <tr>
+                        <td><code>/database/schema.sql</code></td>
+                        <td>Complete database schema</td>
+                    </tr>
+                    <tr>
+                        <td><code>/database/README.md</code></td>
+                        <td>Database setup instructions</td>
+                    </tr>
+                </table>
+                
+                <h2>🔗 Next Steps After Installation</h2>
+                
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>1. Create Admin Account</h3>
+                        <p><a href="create-admin.html">Follow the guide →</a></p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>2. Setup Email</h3>
+                        <p><a href="brevo-setup.html">Configure Brevo →</a></p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>3. Setup Payments</h3>
+                        <p><a href="paypal-setup.html">Configure PayPal →</a></p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>4. Deploy to Production</h3>
+                        <p><a href="deployment.html">Deployment Guide →</a></p>
+                    </div>
+                </div>
+                
+                <div class="alert alert-success">
+                    <strong>✅ Need Help?</strong><br>
+                    Refer to <code>INSTALLATION.md</code> for complete detailed instructions with screenshots and troubleshooting tips.
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bali Adventours | <a href="index.html">Documentation Home</a></p>
+        </div>
+    </div>
+</body>
+</html>

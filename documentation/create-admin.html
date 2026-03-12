@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Admin User - Bali Adventours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>👤 Create Admin User</h1>
+            <p><a href="index.html" style="color: white; opacity: 0.9;">← Back to Documentation</a></p>
+        </div>
+    </div>
+    
+    <div class="main">
+        <div class="container">
+            <div class="content">
+                <div class="alert alert-info">
+                    <strong>📖 Complete Instructions</strong><br>
+                    For detailed steps, see <strong>CREATE_ADMIN_USER.md</strong> in the root directory.
+                </div>
+                
+                <h2>Quick Overview</h2>
+                
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Register a New Account</h3>
+                            <p>Go to <code>/customer/register</code> and create an account</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Update User Role in Database</h3>
+                            <p>Go to Supabase → Table Editor → users table</p>
+                            <p>Find your user and change <code>role</code> to <code>admin</code></p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Access Admin Dashboard</h3>
+                            <p>Visit <code>/admin</code> and login with your credentials</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="alert alert-success">
+                    <strong>✅ Done!</strong> You now have admin access to manage tours, bookings, and settings.
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="container">
+            <p>&copy; 2026 Bali Adventours | <a href="index.html">Documentation Home</a></p>
+        </div>
+    </div>
+</body>
+</html>
